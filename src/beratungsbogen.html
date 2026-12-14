@@ -5,27 +5,37 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Beratung zur Inkontinenzversorgung</title>
     <style>
+        @page {
+            size: A4;
+            margin: 10mm 12mm;
+        }
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
         body {
             font-family: Arial, sans-serif;
-            line-height: 1.6;
+            line-height: 1.2;
             margin: 40px auto;
             max-width: 800px;
             color: #333;
         }
-        h1, h2 {
+        h1 {
+            font-size: 18pt;
+            font-weight: bold;
             text-align: center;
             margin-bottom: 5px;
         }
         h2 {
-            font-size: 1.2rem;
+            font-size: 12pt;
             font-weight: normal;
+            text-align: center;
             margin-top: 0;
             margin-bottom: 20px;
         }
         .subtitle {
             text-align: center;
             font-style: italic;
-            margin-bottom: 30px;
+            margin-bottom: 20px;
         }
         .form-group {
             margin-bottom: 15px;
@@ -44,11 +54,11 @@
             flex: 1;
             border: none;
             border-bottom: 1px solid #000;
-            padding: 2px 5px;
+            padding: 5px 5px;
             outline: none;
         }
         .content-section {
-            margin-top: 25px;
+            margin-top: 10px;
         }
         .content-section h3 {
             font-size: 1.1rem;
@@ -62,20 +72,20 @@
         }
         textarea {
             width: 100%;
-            height: 80px;
+            height: 60px;
             margin-top: 5px;
             border: 1px solid #ccc;
             resize: vertical;
         }
         .declaration {
-            margin-top: 30px;
+            margin-top: 20px;
             font-size: 0.95rem;
         }
         .declaration p {
             margin-bottom: 10px;
         }
         .signature-container {
-            margin-top: 50px;
+            margin-top: 40px;
             display: flex;
             justify-content: space-between;
             gap: 40px;
@@ -85,7 +95,7 @@
         }
         .signature-line {
             border-top: 1px solid #000;
-            margin-top: 40px;
+            margin-top: 10px;
             font-size: 0.85rem;
             text-align: center;
             padding-top: 5px;
@@ -99,9 +109,9 @@
         }
         .stempel-box {
             border: 1px dashed #666;
-            padding: 40px 20px;
+            padding: 20px 20px;
+            font-size: 12pt;
             text-align: center;
-            margin: 30px 0;
             background-color: #fafafa;
         }
     </style>
@@ -110,7 +120,7 @@
 
     <h1>Vertrag gemäß § 127 Abs. 2 SGB V über die Versorgung mit Inkontinenzhilfsmitteln</h1>
     <h2>Anlage 2: Beratung zur Inkontinenzversorgung</h2>
-    <p class="subtitle">(siehe §127 Abs. 4a Satz 1 und 1 SGB V)</p>
+    <p class="subtitle">(siehe §127 Abs. 5 Satz 1 und 2 SGB V)</p>
 
     <form>
         <div class="form-group">
@@ -125,8 +135,6 @@
             <label>Geboren am:</label>
             <label class="form-text">⚕gdatum⚕</label>
         </div>
-
-        <hr style="border: 0; border-top: 1px solid #eee; margin: 25px 0;">
 
         <div class="content-section">
             <h3>Inhalt der Beratung:</h3>
@@ -172,7 +180,7 @@
                     Klötze, ⚕date_beratung⚕
                 </div>
                 <div class="stempel-box">
-                    - Hier die Unterschrift des Mitarbeiters -
+                    - Unterschrift des Mitarbeiters -
                 </div>
                 <div class="signature-line">
                     Name und Unterschrift des fachlich Verantwortlichen

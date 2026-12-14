@@ -7,7 +7,7 @@ package inko;
 /**
  *
  * @author  Martin Pröhl alias MythGraphics
- * @version 5.0.0
+ * @version 5.0.1
  *
  */
 
@@ -43,7 +43,7 @@ import static util.QRCodeGenerator.generateQRCodeImage;
 public class MainFrame extends JFrame {
 
     public final static String NAME     = "MythGraphics InkoProgramm";
-    public final static String VERSION  = "6.0.0";
+    public final static String VERSION  = "6.0.1";
     public final static DateFormat DF   = new SimpleDateFormat("dd.MM.yyyy");
     public final static Color RED       = new Color(255, 102, 102);
     public final static Color GREEN     = new Color( 51, 255,  51);
@@ -1795,14 +1795,14 @@ public class MainFrame extends JFrame {
         // zusätzliche ActionListener für patientComboBox hinzufügen
         patientComboBox.addActionListener( e -> {
             if (isAdjusting) {
-                // Verhindert Endlosschleifen
+                // verhindert Endlosschleifen
                 return;
             }
 
             Object item = patientComboBox.getSelectedItem();
             Patient selected;
             /* Wenn die ComboBox editierbar ist, gibt getSelectedItem() oft nur einen String
-             * (den getippten Text) zurück, statt des Patient-Objekts.
+             * (den getippten Text) zurück, statt dss Patient-Objekt.
              */
             if (item instanceof Patient) {
                 selected = (Patient) item;
@@ -1830,14 +1830,14 @@ public class MainFrame extends JFrame {
                 }
             }
 
-            // neuen Patienten ins Formular laden
-            loadEntry(selected);
+            loadEntry(selected); // neuen Patienten ins Formular laden
         });
 
         patientComboBox.setSelectedIndex(0);
     }
 
-    static PatientComboBoxModel getNewPatientComboBoxModel(final JComboBox<Patient> jComboBox, DBio pio, HasPatient... user) {
+    static PatientComboBoxModel getNewPatientComboBoxModel(final JComboBox<Patient> jComboBox,
+                                                           DBio pio, HasPatient... user) {
         PatientComboBoxModel patientComboBoxModel = new PatientComboBoxModel( pio.getPatientList() );
         jComboBox.setModel(patientComboBoxModel);
         jComboBox.setRenderer( new PatientListCellRenderer() );
@@ -1848,7 +1848,7 @@ public class MainFrame extends JFrame {
         // diverse Listener hinzufügen
         jComboBox.addActionListener( e -> {
             /* Wenn die ComboBox editierbar ist, gibt getSelectedItem() oft nur einen String
-             * (den getippten Text) zurück, statt des Patient-Objekts. Um das zu beheben,
+             * (den getippten Text) zurück, statt das Patient-Objekt. Um das zu beheben,
              * fügen wir eine Logik ein, die beim Drücken von Enter das richtige Objekt auswählt:
              */
             Object selected = jComboBox.getSelectedItem();
@@ -1871,6 +1871,7 @@ public class MainFrame extends JFrame {
                 });
             }
         });
+
         editor.addMouseListener( new MouseAdapter() {
             @Override
             public void mouseClicked(MouseEvent evt) {

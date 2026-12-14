@@ -25,9 +25,9 @@ public class PatientTableCellRenderer extends DefaultTableCellRenderer {
     public final static Color HELLROT  = new Color(255, 200, 200);
 
     @Override
-    public Component getTableCellRendererComponent(
-        JTable table, Object value, boolean isSelected, boolean hasFocus, int row, int column
-    ) {
+    public Component getTableCellRendererComponent(JTable table, Object value,
+                                                   boolean isSelected, boolean hasFocus,
+                                                   int row, int column) {
         super.getTableCellRendererComponent(table, value, isSelected, hasFocus, row, column);
         // Styling für die linke Spalte
         if (column == 0) {
